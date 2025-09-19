@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saviour Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Saviour Test</h1>
+    <input type="text" id="studentName" placeholder="Enter your name">
+    <button onclick="startExam()">Start Test</button>
+
+    <div id="examArea" style="display:none;">
+      <h2 id="welcome"></h2>
+      <div id="timer">Time Left: <span id="time">20:00</span></div>
+      <div id="questionBox"></div>
+
+      <div class="nav-buttons">
+        <button onclick="prevQuestion()">Previous</button>
+        <button onclick="nextQuestion()">Next</button>
+        <button onclick="endExam()">Submit Test</button>
+      </div>
+    </div>
+
+    <div id="result" style="display:none;"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
